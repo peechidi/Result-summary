@@ -1,0 +1,166 @@
+/* Declaring the font-style */
+
+@font-face {
+    font-family: 'Hanken-bold';
+    src: url(assets/fonts/static/HankenGrotesk-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'Hanken-extra-bold';
+    src: url(assets/fonts/static/HankenGrotesk-ExtraBold.ttf);
+    font-weight: 800;
+}
+@font-face {
+    font-family: 'Hanken-medium';
+    src: url(assets/fonts/static/HankenGrotesk-Medium.ttf);
+    font-weight: 500;
+}
+
+/* Declaring the colors to be used */
+
+.color-1 {background-color: hsla(0, 100%, 67%, 0.1);}
+.color-2 {background-color: hsla(39, 100%, 56%, 0.1);}
+.color-3 {background-color: hsla(166, 100%, 37%, 0.1);}
+.color-4 {background-color: hsla(234, 85%, 45%, 0.1);}
+
+.color-item-1 {color: hsl(0, 100%, 67%);}
+.color-item-2 {color: hsl(39, 100%, 56%);}
+.color-item-3 {color: hsl(166, 100%, 37%);}
+.color-item-4 {color: hsl(234, 85%, 45%);}
+
+.white {
+    color: hsl(0, 0%, 100%);
+}
+.transparent {
+    color: hsla(221, 100%, 96%, 0.5);
+}
+.gray {
+    
+    color: hsla(224, 30%, 27%, 0.5);
+}
+
+body {
+    background-color: hsla(168, 52%, 94%, 0.9);
+    font-size: 18px;
+}
+h1 {
+    font-family: 'Hanken-extra-bold';
+    font-size: 18px;
+}
+p {
+    font-family: 'Hanken-medium';
+    font-size: 12px;
+}
+.page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    border-radius: 24px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.result {
+    background-color: hsl(252, 100%, 67%);
+    display: grid;
+    place-items: center; 
+    text-align: center;
+    border-radius: 12px; 
+}
+
+.summary {
+    background-color: hsl(0, 0%, 100%);
+    display: grid;
+}
+
+.result, 
+.summary {
+    padding: 20px;
+}
+.summary h1 {
+    text-align: left;
+}
+
+@media (max-width: 768px)  {
+    .main {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        border-radius: 0;
+    }
+    .result {
+        border-radius: 0 0 24px 24px;
+    }
+    .summary {
+        border-radius: 0;
+    }
+}
+
+.great {
+    margin-block-end: 0;
+}
+.text-center {
+    text-align: center;
+}
+.round {
+    background-color: hsla(256, 72%, 46%, 1);
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+}
+.round p {
+    margin: 0;
+}
+.big-size {
+    font-family: 'Hanken-extra-bold';
+    font-size: 25px;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px;
+    border-radius: 14%;
+    width: fit-content;
+    padding: 3px 3px;
+}
+.brand p {
+    margin: 0;
+}
+.gap{
+    display: flex;
+    column-gap: 50px;
+}
+.gap-added{
+    display: flex;
+    column-gap: 60px;
+}
+.btn-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    border-color: hsl(234, 85%, 45%);
+}
+.btn-color {
+    background-color: hsl(224, 30%, 27%); 
+    color: white;
+    border-radius: 20px;
+    padding-right: 60px;
+    padding-left: 60px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: none;
+    
+}
+.btn-color:hover {
+    background-color: hsl(234, 85%, 45%);
+    cursor: pointer;
+}   
